@@ -28,6 +28,8 @@
   "last_processed_date": "2026-11-27",
   "equity_clp": 49345.3688,
   "return_pct": -1.309262,
-  "updated_at": "2026-11-28 13:17:51 UTC",
-  "diagnostics": []
+  "updated_at": "2026-11-28 17:43:50 UTC",
+  "diagnostics": [
+    "Sesión ya procesada; no se repiten operaciones"
+  ]
 }

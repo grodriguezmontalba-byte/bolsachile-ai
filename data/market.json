@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 13:17:51",
+  "updated_at": "2026-11-28 17:43:50",
   "source": "Yahoo Finance vía yfinance (no oficial)",
   "mode": "virtual",
   "initial_capital_clp": 50000.0,
@@ -365,7 +365,7 @@
           "samples": 24,
           "hit_rate": 0.416667,
           "median_return": -0.003773,
-          "mean_return": 0.001575,
+          "mean_return": 0.001576,
           "worst_return": -0.10809,
           "benchmark_return": 0.00962,
           "eligible": false
@@ -428,7 +428,7 @@
           "samples": 9,
           "hit_rate": null,
           "median_return": -0.040218,
-          "mean_return": -0.019852,
+          "mean_return": -0.019853,
           "worst_return": -0.187253,
           "benchmark_return": -0.01198,
           "eligible": false
