@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 13:17:52",
+  "updated_at": "2026-12-05 17:43:51",
   "source": "Yahoo Finance vía yfinance (no oficial)",
   "mode": "virtual",
   "initial_capital_clp": 50000.0,
@@ -88,7 +88,7 @@
           "median_return": 0.003207,
           "mean_return": 0.006948,
           "worst_return": -0.076933,
-          "benchmark_return": 0.015036,
+          "benchmark_return": 0.015035,
           "eligible": false
         },
         "20": {
@@ -287,7 +287,7 @@
       "samples": 20,
       "hit_rate": 0.3,
       "horizon_sessions": 20,
-      "median_return": -0.010614,
+      "median_return": -0.010613,
       "horizons": {
         "5": {
           "samples": 31,
@@ -310,7 +310,7 @@
         "20": {
           "samples": 20,
           "hit_rate": 0.3,
-          "median_return": -0.010614,
+          "median_return": -0.010613,
           "mean_return": -0.003477,
           "worst_return": -0.166948,
           "benchmark_return": 0.004527,
@@ -529,7 +529,7 @@
           "median_return": 0.019704,
           "mean_return": 0.017,
           "worst_return": -0.074335,
-          "benchmark_return": 0.025169,
+          "benchmark_return": 0.025168,
           "eligible": false
         },
         "40": {
