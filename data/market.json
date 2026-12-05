@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:23:14",
+  "updated_at": "2026-12-05 13:17:52",
   "source": "Yahoo Finance vía yfinance (no oficial)",
   "mode": "virtual",
   "initial_capital_clp": 50000.0,
@@ -11,8 +11,8 @@
     {
       "symbol": "SQM-B",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 49486.0,
+      "date": "2026-12-04",
+      "close": 49760.0,
       "signal": "Esperar / sin entrada",
       "samples": 13,
       "hit_rate": 0.461538,
@@ -65,8 +65,8 @@
     {
       "symbol": "FALABELLA",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 6765.0,
+      "date": "2026-12-04",
+      "close": 6800.0,
       "signal": "Tendencia alcista; observar",
       "samples": 24,
       "hit_rate": 0.666667,
@@ -88,7 +88,7 @@
           "median_return": 0.003207,
           "mean_return": 0.006948,
           "worst_return": -0.076933,
-          "benchmark_return": 0.015035,
+          "benchmark_return": 0.015036,
           "eligible": false
         },
         "20": {
@@ -119,8 +119,8 @@
     {
       "symbol": "COPEC",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 6710.0,
+      "date": "2026-12-04",
+      "close": 6751.0,
       "signal": "Esperar / sin entrada",
       "samples": 19,
       "hit_rate": 0.368421,
@@ -173,8 +173,8 @@
     {
       "symbol": "CHILE",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 194.940002,
+      "date": "2026-12-04",
+      "close": 191.449997,
       "signal": "Esperar / sin entrada",
       "samples": 22,
       "hit_rate": 0.636364,
@@ -227,8 +227,8 @@
     {
       "symbol": "BSANTANDER",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 80.919998,
+      "date": "2026-12-04",
+      "close": 79.220001,
       "signal": "Esperar / sin entrada",
       "samples": 25,
       "hit_rate": 0.6,
@@ -281,8 +281,8 @@
     {
       "symbol": "CENCOSUD",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 1748.599976,
+      "date": "2026-12-04",
+      "close": 1744.0,
       "signal": "Esperar / sin entrada",
       "samples": 20,
       "hit_rate": 0.3,
@@ -335,8 +335,8 @@
     {
       "symbol": "ENELCHILE",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 84.400002,
+      "date": "2026-12-04",
+      "close": 86.5,
       "signal": "Esperar / sin entrada",
       "samples": 25,
       "hit_rate": 0.44,
@@ -389,8 +389,8 @@
     {
       "symbol": "CMPC",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 955.0,
+      "date": "2026-12-04",
+      "close": 960.0,
       "signal": "Esperar / sin entrada",
       "samples": 12,
       "hit_rate": 0.416667,
@@ -428,7 +428,7 @@
           "samples": 9,
           "hit_rate": null,
           "median_return": -0.040218,
-          "mean_return": -0.019853,
+          "mean_return": -0.019852,
           "worst_return": -0.187253,
           "benchmark_return": -0.01198,
           "eligible": false
@@ -443,48 +443,48 @@
     {
       "symbol": "CAP",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 3688.0,
+      "date": "2026-12-04",
+      "close": 3508.199951,
       "signal": "Esperar / sin entrada",
-      "samples": 16,
-      "hit_rate": 0.25,
+      "samples": 15,
+      "hit_rate": 0.333333,
       "horizon_sessions": 20,
-      "median_return": -0.043877,
+      "median_return": -0.035484,
       "horizons": {
         "5": {
-          "samples": 23,
-          "hit_rate": 0.304348,
-          "median_return": -0.00778,
-          "mean_return": -0.008941,
+          "samples": 22,
+          "hit_rate": 0.318182,
+          "median_return": -0.007719,
+          "mean_return": -0.008548,
           "worst_return": -0.084409,
-          "benchmark_return": -0.000981,
+          "benchmark_return": -0.000585,
           "eligible": false
         },
         "10": {
           "samples": 19,
           "hit_rate": 0.315789,
-          "median_return": -0.025799,
-          "mean_return": -0.013091,
+          "median_return": -0.026616,
+          "mean_return": -0.016104,
           "worst_return": -0.158276,
-          "benchmark_return": -0.005164,
+          "benchmark_return": -0.008201,
           "eligible": false
         },
         "20": {
-          "samples": 16,
-          "hit_rate": 0.25,
-          "median_return": -0.043877,
-          "mean_return": -0.017355,
+          "samples": 15,
+          "hit_rate": 0.333333,
+          "median_return": -0.035484,
+          "mean_return": -0.008988,
           "worst_return": -0.146853,
-          "benchmark_return": -0.009462,
+          "benchmark_return": -0.001028,
           "eligible": false
         },
         "40": {
           "samples": 13,
           "hit_rate": 0.307692,
           "median_return": -0.043438,
-          "mean_return": -0.019448,
+          "mean_return": -0.018866,
           "worst_return": -0.185764,
-          "benchmark_return": -0.011572,
+          "benchmark_return": -0.010985,
           "eligible": false
         }
       },
@@ -497,8 +497,8 @@
     {
       "symbol": "ANDINA-B",
       "status": "ok",
-      "date": "2026-12-03",
-      "close": 4850.0,
+      "date": "2026-12-04",
+      "close": 4972.0,
       "signal": "Tendencia alcista; observar",
       "samples": 23,
       "hit_rate": 0.565217,
@@ -549,17 +549,17 @@
       "note": "Datos ajustados de Yahoo; ejecución virtual aproximada al cierre de la sesión siguiente."
     }
   ],
-  "latest_close_date": "2026-12-03",
+  "latest_close_date": "2026-12-04",
   "data_dates_by_symbol": {
-    "SQM-B": "2026-12-03",
-    "FALABELLA": "2026-12-03",
-    "COPEC": "2026-12-03",
-    "CHILE": "2026-12-03",
-    "BSANTANDER": "2026-12-03",
-    "CENCOSUD": "2026-12-03",
-    "ENELCHILE": "2026-12-03",
-    "CMPC": "2026-12-03",
-    "CAP": "2026-12-03",
-    "ANDINA-B": "2026-12-03"
+    "SQM-B": "2026-12-04",
+    "FALABELLA": "2026-12-04",
+    "COPEC": "2026-12-04",
+    "CHILE": "2026-12-04",
+    "BSANTANDER": "2026-12-04",
+    "CENCOSUD": "2026-12-04",
+    "ENELCHILE": "2026-12-04",
+    "CMPC": "2026-12-04",
+    "CAP": "2026-12-04",
+    "ANDINA-B": "2026-12-04"
   }
 }

@@ -7,10 +7,10 @@
       "symbol": "ANDINA-B",
       "shares": 3,
       "entry_price": 4803.799,
-      "last_price": 4850.0,
+      "last_price": 4972.0,
       "entry_date": "2026-11-17",
-      "last_mark_date": "2026-12-03",
-      "elapsed_sessions": 12,
+      "last_mark_date": "2026-12-04",
+      "elapsed_sessions": 13,
       "horizon_sessions": 40
     }
   ],
@@ -25,11 +25,9 @@
       "note": "Compra virtual al cierre disponible posterior a señal"
     }
   ],
-  "last_processed_date": "2026-12-03",
-  "equity_clp": 50095.3688,
-  "return_pct": 0.190738,
-  "updated_at": "2026-12-04 20:23:14 UTC",
-  "diagnostics": [
-    "Sesión ya procesada; no se repiten operaciones"
-  ]
+  "last_processed_date": "2026-12-04",
+  "equity_clp": 50461.3688,
+  "return_pct": 0.922738,
+  "updated_at": "2026-12-05 13:17:52 UTC",
+  "diagnostics": []
 }
